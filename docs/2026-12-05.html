@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사역게시판 12/5(토)</title>
+<style>
+  :root { --bg:#f6f5f2; --card:#fff; --text:#1d1d1f; --sub:#6b6b70; --line:#e6e4df; --accent:#2f5d8a; --chip:#eaeef3; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161618; --card:#202023; --text:#ececee; --sub:#9a9aa1; --line:#333338; --accent:#8db6e0; --chip:#2a2f36; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; line-height:1.5; }
+  main { max-width:720px; margin:0 auto; padding:20px 16px 60px; }
+  header h1 { font-size:22px; margin:0 0 4px; }
+  header p { margin:0 0 14px; color:var(--sub); font-size:14px; }
+  header p a { color:var(--accent); }
+  input[type=search] { width:100%; padding:11px 14px; font-size:16px; border:1px solid var(--line); border-radius:10px; background:var(--card); color:var(--text); }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; margin:12px 0 4px; }
+  .chip { padding:4px 10px; border-radius:999px; background:var(--chip); color:var(--text); text-decoration:none; font-size:13px; }
+  section { margin-top:22px; }
+  h2 { font-size:17px; margin:0 0 8px; position:sticky; top:0; background:var(--bg); padding:6px 0; }
+  .count { color:var(--sub); font-weight:normal; font-size:14px; }
+  ul { list-style:none; margin:0; padding:0; background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  li { padding:12px 14px; border-top:1px solid var(--line); }
+  li:first-child { border-top:0; }
+  li a { color:var(--text); text-decoration:none; font-weight:600; }
+  li a:visited { color:var(--sub); }
+  .meta, .dept { font-size:13px; color:var(--sub); margin-top:2px; }
+  .dept { color:var(--accent); }
+  .empty { color:var(--sub); text-align:center; padding:40px 0; }
+  footer { margin-top:36px; font-size:13px; color:var(--sub); }
+  footer .days { display:flex; flex-wrap:wrap; gap:8px; margin-top:6px; }
+  footer a { color:var(--accent); }
+  footer a.current { font-weight:700; text-decoration:none; color:var(--text); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>총신대 사역게시판 · 12/5(토)</h1>
+    <p>새 글 33개 · <a href="https://www.csu.ac.kr/?m1=page&menu_id=1110" target="_blank" rel="noopener">게시판 바로가기</a></p>
+    <input type="search" id="q" placeholder="검색 (예: 교육전도사, 청년부, 파트, 수원)">
+    <div class="chips"><a class="chip" href="#" data-go="서울">서울 15</a><a class="chip" href="#" data-go="경기">경기 10</a><a class="chip" href="#" data-go="부산">부산 2</a><a class="chip" href="#" data-go="인천">인천 2</a><a class="chip" href="#" data-go="대전">대전 2</a><a class="chip" href="#" data-go="충북">충북 1</a><a class="chip" href="#" data-go="충남">충남 1</a></div>
+  </header>
+  
+  <section data-region="서울">
+    <h2>서울 <span class="count">15</span></h2>
+    <ul>
+      <li data-text="■ 동도교회와 함께 할 동역자를 모십니다■ 동도교회 서울 동대문구 제기동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129547" target="_blank" rel="noopener">■ 동도교회와 함께 할 동역자를 모십니다■</a>
+        <div class="meta">동도교회 · 서울 동대문구 제기동</div>
+        
+      </li>
+      <li data-text="북성실교회에서 동역자를 모십니다. 북성실교회 서울 도봉구 창동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129546" target="_blank" rel="noopener">북성실교회에서 동역자를 모십니다.</a>
+        <div class="meta">북성실교회 · 서울 도봉구 창동</div>
+        
+      </li>
+      <li data-text="&#39;오금제일교회&#39; 동역자 모집(전임 또는 파트) 오금제일교회 서울 송파구 오금동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129544" target="_blank" rel="noopener">&#39;오금제일교회&#39; 동역자 모집(전임 또는 파트)</a>
+        <div class="meta">오금제일교회 · 서울 송파구 오금동</div>
+        
+      </li>
+      <li data-text="(끌어올림)천호교회에서 동역자를 모십니다. (전임 또는 준전임 - 목사/강도사/전도사) 천호교회 서울 강동구 천호동 아래">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129543" target="_blank" rel="noopener">(끌어올림)천호교회에서 동역자를 모십니다. (전임 또는 준전임 - 목사/강도사/전도사)</a>
+        <div class="meta">천호교회 · 서울 강동구 천호동</div>
+        <div class="dept">아래</div>
+      </li>
+      <li data-text="아현교회에서 함께할 동역자를 모십니다 아현교회 서울 마포구 아현동 중고등부 및 기타사역">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129542" target="_blank" rel="noopener">아현교회에서 함께할 동역자를 모십니다</a>
+        <div class="meta">아현교회 · 서울 마포구 아현동</div>
+        <div class="dept">중고등부 및 기타사역</div>
+      </li>
+      <li data-text="[제일성도교회] 고등부와 방송실을 담당할 준전임 사역자를 모십니다. 제일성도교회 서울 관악구 신림동 고등부와 방송실">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129541" target="_blank" rel="noopener">[제일성도교회] 고등부와 방송실을 담당할 준전임 사역자를 모십니다.</a>
+        <div class="meta">제일성도교회 · 서울 관악구 신림동</div>
+        <div class="dept">고등부와 방송실</div>
+      </li>
+      <li data-text="예수가족교회에서(담임목사 백금산) 함께 사역할 전임 부목사님을(청년2부) 모십니다. 예수가족교회 서울 마포구 서교동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129540" target="_blank" rel="noopener">예수가족교회에서(담임목사 백금산) 함께 사역할 전임 부목사님을(청년2부) 모십니다.</a>
+        <div class="meta">예수가족교회 · 서울 마포구 서교동</div>
+        
+      </li>
+      <li data-text="유.초등부 전도사님을 모십니다. 산돌교회 서울 중구 신당동 유.초등부">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129534" target="_blank" rel="noopener">유.초등부 전도사님을 모십니다.</a>
+        <div class="meta">산돌교회 · 서울 중구 신당동</div>
+        <div class="dept">유.초등부</div>
+      </li>
+      <li data-text="[ 끌어올림] 강동구 길동교회에서 전임 교역자를 정중히 모십니다.  서울 강동구 길동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129529" target="_blank" rel="noopener">[ 끌어올림] 강동구 길동교회에서 전임 교역자를 정중히 모십니다.</a>
+        <div class="meta">서울 강동구 길동</div>
+        
+      </li>
+      <li data-text="일원중앙교회와 함께 할 귀중한 동역자(파트)를 모십니다 일원중앙교회 서울 강남구 일원동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129526" target="_blank" rel="noopener">일원중앙교회와 함께 할 귀중한 동역자(파트)를 모십니다</a>
+        <div class="meta">일원중앙교회 · 서울 강남구 일원동</div>
+        
+      </li>
+      <li data-text="[삼광교회(서울, 천호동)에서 동역자(교육 파트)를 모십니다] 삼광교회(서울, 천호동) 서울 강동구 천호동 1. 대상: 교육 파트  2. 담당: 주일학교(중고등부)">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129525" target="_blank" rel="noopener">[삼광교회(서울, 천호동)에서 동역자(교육 파트)를 모십니다]</a>
+        <div class="meta">삼광교회(서울, 천호동) · 서울 강동구 천호동</div>
+        <div class="dept">1. 대상: 교육 파트  2. 담당: 주일학교(중고등부)</div>
+      </li>
+      <li data-text="서울 종로구 동인교회에서 전임사역자를 정중히 모십니다 동인교회 서울 종로구 창신동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129520" target="_blank" rel="noopener">서울 종로구 동인교회에서 전임사역자를 정중히 모십니다</a>
+        <div class="meta">동인교회 · 서울 종로구 창신동</div>
+        
+      </li>
+      <li data-text="서울 성북동에 있는 성북교회에서 주일학교 파트 사역자 및 준전임 사역자(전도사, 강도사, 목사)를 청빙합니다. 성북교회 서울 성북구 성북동 교육부서 및 행정">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129519" target="_blank" rel="noopener">서울 성북동에 있는 성북교회에서 주일학교 파트 사역자 및 준전임 사역자(전도사, 강도사, 목사)를 청빙합니다.</a>
+        <div class="meta">성북교회 · 서울 성북구 성북동</div>
+        <div class="dept">교육부서 및 행정</div>
+      </li>
+      <li data-text="상도제일교회에서 동역하실 교역자님(전임)을 모십니다. 상도제일교회 서울 동작구 상도동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129518" target="_blank" rel="noopener">상도제일교회에서 동역하실 교역자님(전임)을 모십니다.</a>
+        <div class="meta">상도제일교회 · 서울 동작구 상도동</div>
+        
+      </li>
+      <li data-text="성동구 성석교회에서 전임 사역자를 모십니다. 성석교회 서울 성동구 마장동 아래">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129511" target="_blank" rel="noopener">성동구 성석교회에서 전임 사역자를 모십니다.</a>
+        <div class="meta">성석교회 · 서울 성동구 마장동</div>
+        <div class="dept">아래</div>
+      </li>
+    </ul>
+  </section>
+  <section data-region="경기">
+    <h2>경기 <span class="count">10</span></h2>
+    <ul>
+      <li data-text="2027년을 함께 동역할 사역자를 모십니다. 영화교회 경기 수원시 장안구 정자동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129539" target="_blank" rel="noopener">2027년을 함께 동역할 사역자를 모십니다.</a>
+        <div class="meta">영화교회 · 경기 수원시 장안구 정자동</div>
+        
+      </li>
+      <li data-text="성산교회에서 함께 사역할 동역자를 찾습니다(유초등부 파트사역) 성산교회 경기 성남시 중원구 금광동 유초등부">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129537" target="_blank" rel="noopener">성산교회에서 함께 사역할 동역자를 찾습니다(유초등부 파트사역)</a>
+        <div class="meta">성산교회 · 경기 성남시 중원구 금광동</div>
+        <div class="dept">유초등부</div>
+      </li>
+      <li data-text="성산교회에서 함께 사역할 동역자를 찾습니다(청년부 전임사역) 성산교회 경기 성남시 중원구 금광동 청년부 / 교구 / 설교">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129536" target="_blank" rel="noopener">성산교회에서 함께 사역할 동역자를 찾습니다(청년부 전임사역)</a>
+        <div class="meta">성산교회 · 경기 성남시 중원구 금광동</div>
+        <div class="dept">청년부 / 교구 / 설교</div>
+      </li>
+      <li data-text="전임 사역자 및 교육 파트 사역자를 청빙합니다. 은평교회 경기 고양시 덕양구 지축동 전임: 교육부서/행정, 파트: 교육부서">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129535" target="_blank" rel="noopener">전임 사역자 및 교육 파트 사역자를 청빙합니다.</a>
+        <div class="meta">은평교회 · 경기 고양시 덕양구 지축동</div>
+        <div class="dept">전임: 교육부서/행정, 파트: 교육부서</div>
+      </li>
+      <li data-text="온사랑교회에서 동역자를 모십니다.(전임 또는 파트(준전임)) 온사랑교회 경기 수원시 권선구 권선동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129532" target="_blank" rel="noopener">온사랑교회에서 동역자를 모십니다.(전임 또는 파트(준전임))</a>
+        <div class="meta">온사랑교회 · 경기 수원시 권선구 권선동</div>
+        
+      </li>
+      <li data-text="반월제일교회에서 함께 동역할 파트 사역자를 모십니다. 반월제일교회 경기 안산시 상록구 건건동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129528" target="_blank" rel="noopener">반월제일교회에서 함께 동역할 파트 사역자를 모십니다.</a>
+        <div class="meta">반월제일교회 · 경기 안산시 상록구 건건동</div>
+        
+      </li>
+      <li data-text="서광교회에서 2027년 하나님 나라 공동체를 함께 세워갈 동역자를 모집합니다. 서광교회 경기 광명시 하안동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129524" target="_blank" rel="noopener">서광교회에서 2027년 하나님 나라 공동체를 함께 세워갈 동역자를 모집합니다.</a>
+        <div class="meta">서광교회 · 경기 광명시 하안동</div>
+        
+      </li>
+      <li data-text="(끌어올림)곤지암 만나교회에서 사역자를 모십니다. 곤지암만나교회 경기 광주시 곤지암리 아래">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129521" target="_blank" rel="noopener">(끌어올림)곤지암 만나교회에서 사역자를 모십니다.</a>
+        <div class="meta">곤지암만나교회 · 경기 광주시 곤지암리</div>
+        <div class="dept">아래</div>
+      </li>
+      <li data-text="새빛교회에서 중고등부 전도사님을 모십니다. 새빛교회 경기 광명시 하안동 중고등부">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129517" target="_blank" rel="noopener">새빛교회에서 중고등부 전도사님을 모십니다.</a>
+        <div class="meta">새빛교회 · 경기 광명시 하안동</div>
+        <div class="dept">중고등부</div>
+      </li>
+      <li data-text="교육 담당 교역자 청빙 예림 교회 경기 파주시 동패동 교육부서">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129512" target="_blank" rel="noopener">교육 담당 교역자 청빙</a>
+        <div class="meta">예림 교회 · 경기 파주시 동패동</div>
+        <div class="dept">교육부서</div>
+      </li>
+    </ul>
+  </section>
+  <section data-region="부산">
+    <h2>부산 <span class="count">2</span></h2>
+    <ul>
+      <li data-text="부산동부교회에서 파트 사역자를 정중히 모십니다! 동부교회 부산 금정구 서동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129538" target="_blank" rel="noopener">부산동부교회에서 파트 사역자를 정중히 모십니다!</a>
+        <div class="meta">동부교회 · 부산 금정구 서동</div>
+        
+      </li>
+      <li data-text="(부산) 이삭교회에서 동역자를 모십니다. 이삭교회 부산 금정구 구서동 .">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129530" target="_blank" rel="noopener">(부산) 이삭교회에서 동역자를 모십니다.</a>
+        <div class="meta">이삭교회 · 부산 금정구 구서동</div>
+        <div class="dept">.</div>
+      </li>
+    </ul>
+  </section>
+  <section data-region="인천">
+    <h2>인천 <span class="count">2</span></h2>
+    <ul>
+      <li data-text="전임 목사님을 정중히 모십니다. (끌어올림) 옥련중앙교회 인천 연수구 옥련동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129533" target="_blank" rel="noopener">전임 목사님을 정중히 모십니다. (끌어올림)</a>
+        <div class="meta">옥련중앙교회 · 인천 연수구 옥련동</div>
+        
+      </li>
+      <li data-text="(끌어올림)영천교회에서 청년부 전임과 중고등부 준전임 또는 파트 사역자 각 1명씩을 정중히 모십니다. 영천교회 인천 미추홀구 주안동 청년부, 중고등부">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129516" target="_blank" rel="noopener">(끌어올림)영천교회에서 청년부 전임과 중고등부 준전임 또는 파트 사역자 각 1명씩을 정중히 모십니다.</a>
+        <div class="meta">영천교회 · 인천 미추홀구 주안동</div>
+        <div class="dept">청년부, 중고등부</div>
+      </li>
+    </ul>
+  </section>
+  <section data-region="대전">
+    <h2>대전 <span class="count">2</span></h2>
+    <ul>
+      <li data-text="대전새미래교회에서 부교역자(부목사)로 섬겨주실 사역자를 모십니다. 대전새미래교회 대전 유성구 지족동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129531" target="_blank" rel="noopener">대전새미래교회에서 부교역자(부목사)로 섬겨주실 사역자를 모십니다.</a>
+        <div class="meta">대전새미래교회 · 대전 유성구 지족동</div>
+        
+      </li>
+      <li data-text="[끌올]대전대일장로교회에서 전임사역자를 초빙합니다. 대전대일장로교회 대전 서구 변동 행정, 교구 등">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129515" target="_blank" rel="noopener">[끌올]대전대일장로교회에서 전임사역자를 초빙합니다.</a>
+        <div class="meta">대전대일장로교회 · 대전 서구 변동</div>
+        <div class="dept">행정, 교구 등</div>
+      </li>
+    </ul>
+  </section>
+  <section data-region="충북">
+    <h2>충북 <span class="count">1</span></h2>
+    <ul>
+      <li data-text="고암교회에서 함께 동역하실 전임 사역자 1분을 정중히 모십니다. 고암교회 충북 제천시 고암동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129522" target="_blank" rel="noopener">고암교회에서 함께 동역하실 전임 사역자 1분을 정중히 모십니다.</a>
+        <div class="meta">고암교회 · 충북 제천시 고암동</div>
+        
+      </li>
+    </ul>
+  </section>
+  <section data-region="충남">
+    <h2>충남 <span class="count">1</span></h2>
+    <ul>
+      <li data-text="[대전/계룡] 나눔의교회에서 파트,전임사역자를 모십니다. 나눔의교회 충남 계룡시 금암동 교육부">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1129513" target="_blank" rel="noopener">[대전/계룡] 나눔의교회에서 파트,전임사역자를 모십니다.</a>
+        <div class="meta">나눔의교회 · 충남 계룡시 금암동</div>
+        <div class="dept">교육부</div>
+      </li>
+    </ul>
+  </section>
+  <p class="empty" id="none" hidden>검색 결과가 없어요.</p>
+  <footer>
+    지난 날짜
+    <div class="days"><a href="./2026-12-05.html" class="current">12/5(토)</a><a href="./2026-12-03.html">12/3(목)</a><a href="./2026-11-30.html">11/30(월)</a><a href="./2026-11-29.html">11/29(일)</a><a href="./2026-11-28.html">11/28(토)</a><a href="./2026-11-27.html">11/27(금)</a><a href="./2026-11-26.html">11/26(목)</a><a href="./2026-11-25.html">11/25(수)</a><a href="./2026-11-24.html">11/24(화)</a><a href="./2026-11-23.html">11/23(월)</a><a href="./2026-11-22.html">11/22(일)</a><a href="./2026-11-21.html">11/21(토)</a><a href="./2026-11-20.html">11/20(금)</a><a href="./2026-11-19.html">11/19(목)</a></div>
+  </footer>
+</main>
+<script>
+  const q = document.getElementById('q');
+  q.addEventListener('input', () => {
+    const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+    let any = false;
+    document.querySelectorAll('section').forEach((sec) => {
+      let n = 0;
+      sec.querySelectorAll('li').forEach((li) => {
+        const hit = words.every((w) => li.dataset.text.includes(w));
+        li.hidden = !hit;
+        if (hit) n++;
+      });
+      sec.hidden = n === 0;
+      sec.querySelector('.count').textContent = n;
+      if (n) any = true;
+    });
+    document.getElementById('none').hidden = any;
+  });
+  document.querySelectorAll('[data-go]').forEach((chip) => chip.addEventListener('click', (e) => {
+    e.preventDefault();
+    document.querySelector('section[data-region="' + chip.dataset.go + '"]')?.scrollIntoView({ behavior: 'smooth' });
+  }));
+</script>
+</body>
+</html>
