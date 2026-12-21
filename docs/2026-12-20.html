@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사역게시판 12/20(일)</title>
+<style>
+  :root { --bg:#f6f5f2; --card:#fff; --text:#1d1d1f; --sub:#6b6b70; --line:#e6e4df; --accent:#2f5d8a; --chip:#eaeef3; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161618; --card:#202023; --text:#ececee; --sub:#9a9aa1; --line:#333338; --accent:#8db6e0; --chip:#2a2f36; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; line-height:1.5; }
+  main { max-width:720px; margin:0 auto; padding:20px 16px 60px; }
+  header h1 { font-size:22px; margin:0 0 4px; }
+  header p { margin:0 0 14px; color:var(--sub); font-size:14px; }
+  header p a { color:var(--accent); }
+  input[type=search] { width:100%; padding:11px 14px; font-size:16px; border:1px solid var(--line); border-radius:10px; background:var(--card); color:var(--text); }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; margin:12px 0 4px; }
+  .chip { padding:4px 10px; border-radius:999px; background:var(--chip); color:var(--text); text-decoration:none; font-size:13px; }
+  section { margin-top:22px; }
+  h2 { font-size:17px; margin:0 0 8px; position:sticky; top:0; background:var(--bg); padding:6px 0; }
+  .count { color:var(--sub); font-weight:normal; font-size:14px; }
+  ul { list-style:none; margin:0; padding:0; background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  li { padding:12px 14px; border-top:1px solid var(--line); }
+  li:first-child { border-top:0; }
+  li a { color:var(--text); text-decoration:none; font-weight:600; }
+  li a:visited { color:var(--sub); }
+  .meta, .dept { font-size:13px; color:var(--sub); margin-top:2px; }
+  .dept { color:var(--accent); }
+  .empty { color:var(--sub); text-align:center; padding:40px 0; }
+  footer { margin-top:36px; font-size:13px; color:var(--sub); }
+  footer .days { display:flex; flex-wrap:wrap; gap:8px; margin-top:6px; }
+  footer a { color:var(--accent); }
+  footer a.current { font-weight:700; text-decoration:none; color:var(--text); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>총신대 사역게시판 · 12/20(일)</h1>
+    <p>새 글 11개 · <a href="https://www.csu.ac.kr/?m1=page&menu_id=1110" target="_blank" rel="noopener">게시판 바로가기</a></p>
+    <input type="search" id="q" placeholder="검색 (예: 교육전도사, 청년부, 파트, 수원)">
+    <div class="chips"><a class="chip" href="#" data-go="경기">경기 6</a><a class="chip" href="#" data-go="서울">서울 3</a><a class="chip" href="#" data-go="강원">강원 1</a><a class="chip" href="#" data-go="부산">부산 1</a></div>
+  </header>
+  
+  <section data-region="경기">
+    <h2>경기 <span class="count">6</span></h2>
+    <ul>
+      <li data-text="전임 사역자 및 교육 파트 사역자를 청빙합니다. 은평교회 경기 고양시 덕양구 지축동 전임: 교육부서/행정, 파트: 교육부서">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1130028" target="_blank" rel="noopener">전임 사역자 및 교육 파트 사역자를 청빙합니다.</a>
+        <div class="meta">은평교회 · 경기 고양시 덕양구 지축동</div>
+        <div class="dept">전임: 교육부서/행정, 파트: 교육부서</div>
+      </li>
+      <li data-text="▣ 2027년 기쁨의교회를 함께 이끌어갈 교역자를 정중히 모십니다 ▣ 기쁨의교회 경기 의왕시 내손동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1130026" target="_blank" rel="noopener">▣ 2027년 기쁨의교회를 함께 이끌어갈 교역자를 정중히 모십니다 ▣</a>
+        <div class="meta">기쁨의교회 · 경기 의왕시 내손동</div>
+        
+      </li>
+      <li data-text="함께 동역할 사역자를 모십니다. 영화교회 경기 수원시 장안구 정자동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1130025" target="_blank" rel="noopener">함께 동역할 사역자를 모십니다.</a>
+        <div class="meta">영화교회 · 경기 수원시 장안구 정자동</div>
+        
+      </li>
+      <li data-text="(수정) 예수가온교회에서 함께 섬길 동역자를 청빙합니다 예수가온교회 경기 구리시 갈매동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1130024" target="_blank" rel="noopener">(수정) 예수가온교회에서 함께 섬길 동역자를 청빙합니다</a>
+        <div class="meta">예수가온교회 · 경기 구리시 갈매동</div>
+        
+      </li>
+      <li data-text="양문교회(경기도 군포시 부곡동)에서 전임, 준전임, 파트 사역자를 모십니다. 양문교회 경기 군포시 부곡동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1130022" target="_blank" rel="noopener">양문교회(경기도 군포시 부곡동)에서 전임, 준전임, 파트 사역자를 모십니다.</a>
+        <div class="meta">양문교회 · 경기 군포시 부곡동</div>
+        
+      </li>
+      <li data-text="반월제일교회에서 함께 동역할 파트 사역자를 모십니다. 반월제일교회 경기 안산시 상록구 건건동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1130020" target="_blank" rel="noopener">반월제일교회에서 함께 동역할 파트 사역자를 모십니다.</a>
+        <div class="meta">반월제일교회 · 경기 안산시 상록구 건건동</div>
+        
+      </li>
+    </ul>
+  </section>
+  <section data-region="서울">
+    <h2>서울 <span class="count">3</span></h2>
+    <ul>
+      <li data-text="오금제일교회 동역자 모집(전임 또는 파트) 오금제일교회 서울 송파구 오금동 ">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1130027" target="_blank" rel="noopener">오금제일교회 동역자 모집(전임 또는 파트)</a>
+        <div class="meta">오금제일교회 · 서울 송파구 오금동</div>
+        
+      </li>
+      <li data-text="한국누가회cmf에서 2027년부터 함께 사역하실 전임목사님 한 분을 더 모십니다. 한국누가회cmf 서울 용산구 동자동 학사학원사역부 서울경기지역">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1130023" target="_blank" rel="noopener">한국누가회CMF에서 2027년부터 함께 사역하실 전임목사님 한 분을 더 모십니다.</a>
+        <div class="meta">한국누가회CMF · 서울 용산구 동자동</div>
+        <div class="dept">학사학원사역부 서울경기지역</div>
+      </li>
+      <li data-text="성동구 성석교회에서 전임 사역자를 모십니다. 성석교회 서울 성동구 마장동 아래">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1130021" target="_blank" rel="noopener">성동구 성석교회에서 전임 사역자를 모십니다.</a>
+        <div class="meta">성석교회 · 서울 성동구 마장동</div>
+        <div class="dept">아래</div>
+      </li>
+    </ul>
+  </section>
+  <section data-region="강원">
+    <h2>강원 <span class="count">1</span></h2>
+    <ul>
+      <li data-text="원주신일교회에서 파트타임 사역자를 모십니다. 원주신일교회 강원특별자치도 원주시 일산동 중고등부, 청년부 (겸임)">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1130030" target="_blank" rel="noopener">원주신일교회에서 파트타임 사역자를 모십니다.</a>
+        <div class="meta">원주신일교회 · 강원특별자치도 원주시 일산동</div>
+        <div class="dept">중고등부, 청년부 (겸임)</div>
+      </li>
+    </ul>
+  </section>
+  <section data-region="부산">
+    <h2>부산 <span class="count">1</span></h2>
+    <ul>
+      <li data-text="[담임목사 청빙] 부산 섬기는사람들교회에서 담임목사님을 정중히 모십니다. 섬기는사람들교회 부산 사하구 장림동 담임목사">
+        <a href="https://www.csu.ac.kr/?m1=page_ministry_detail&amp;menu_id=1110&amp;board_content_id=1130029" target="_blank" rel="noopener">[담임목사 청빙] 부산 섬기는사람들교회에서 담임목사님을 정중히 모십니다.</a>
+        <div class="meta">섬기는사람들교회 · 부산 사하구 장림동</div>
+        <div class="dept">담임목사</div>
+      </li>
+    </ul>
+  </section>
+  <p class="empty" id="none" hidden>검색 결과가 없어요.</p>
+  <footer>
+    지난 날짜
+    <div class="days"><a href="./2026-12-20.html" class="current">12/20(일)</a><a href="./2026-12-19.html">12/19(토)</a><a href="./2026-12-18.html">12/18(금)</a><a href="./2026-12-17.html">12/17(목)</a><a href="./2026-12-16.html">12/16(수)</a><a href="./2026-12-15.html">12/15(화)</a><a href="./2026-12-13.html">12/13(일)</a><a href="./2026-12-12.html">12/12(토)</a><a href="./2026-12-11.html">12/11(금)</a><a href="./2026-12-10.html">12/10(목)</a><a href="./2026-12-09.html">12/9(수)</a><a href="./2026-12-08.html">12/8(화)</a><a href="./2026-12-07.html">12/7(월)</a><a href="./2026-12-06.html">12/6(일)</a></div>
+  </footer>
+</main>
+<script>
+  const q = document.getElementById('q');
+  q.addEventListener('input', () => {
+    const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+    let any = false;
+    document.querySelectorAll('section').forEach((sec) => {
+      let n = 0;
+      sec.querySelectorAll('li').forEach((li) => {
+        const hit = words.every((w) => li.dataset.text.includes(w));
+        li.hidden = !hit;
+        if (hit) n++;
+      });
+      sec.hidden = n === 0;
+      sec.querySelector('.count').textContent = n;
+      if (n) any = true;
+    });
+    document.getElementById('none').hidden = any;
+  });
+  document.querySelectorAll('[data-go]').forEach((chip) => chip.addEventListener('click', (e) => {
+    e.preventDefault();
+    document.querySelector('section[data-region="' + chip.dataset.go + '"]')?.scrollIntoView({ behavior: 'smooth' });
+  }));
+</script>
+</body>
+</html>
